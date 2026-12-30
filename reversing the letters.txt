@@ -1,0 +1,20 @@
+#include<stdio.h>
+#include<string.h>
+int main() 
+{
+    int i;
+    
+    int reverse=0;
+    char values[] = "HELLO";
+    for(i=0;values[i]!='\0';i++)
+    {
+        reverse++;
+    }
+        printf("reverse the string : ");
+        for(i=reverse -1;i>=0;i--)
+        {
+            printf("%c",values[i]);
+            
+        }
+        return 0;
+}
